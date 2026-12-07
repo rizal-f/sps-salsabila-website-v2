@@ -24,7 +24,7 @@ export default function FaqSection() {
       emoji: '🏫',
     },
     {
-      q: 'Apakah ada program trial class atau kunjungan sekolah untuk calon siswa?',
+      q: 'Apakah ada kunjungan sekolah untuk calon siswa?',
       a: 'Tentu saja! Ayah dan Bunda dapat menghubungi admin Ibu Novi via WhatsApp untuk menjadwalkan kunjungan sekolah dan sesi perkenalan suasana kelas bersama ananda.',
       emoji: '🤝',
     },

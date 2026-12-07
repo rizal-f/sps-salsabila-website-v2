@@ -38,7 +38,6 @@ export default function RegistrationSection() {
     'Saya ingin mendaftarkan anak saya untuk tahun ajaran baru.',
     'Berapa rincian biaya pendaftaran & SPP bulanan?',
     'Apakah masih ada kuota untuk kelas ananda?',
-    'Saya ingin menjadwalkan kunjungan / trial class.',
   ];
 
   const handleSubmit = (e) => {
